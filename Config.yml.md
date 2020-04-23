@@ -1,15 +1,17 @@
-`multiverse:`
-  `world:`
-    `censor-list: <list ID>`
-  `world2:`
+```
+multiverse:
+  world:
+    censor-list: <list ID>
+  world2:
 
-`chat-moderation:`
-  `censor-list:`
-    `example:`
-      `- badword`
-      `- reallybadword`
+chat-moderation:
+  censor-list:
+    example:
+      - badword
+      - reallybadword
 
-`world-groups:`
-  `example:`
-    `- world`
-    `- world2`
+world-groups:
+  example:
+    - world
+    - world2
+```
